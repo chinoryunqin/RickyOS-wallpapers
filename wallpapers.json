@@ -234,20 +234,32 @@
   {
    "name": "猫猫咖啡时间",
    "file": "s21-cat-coffee-break.png",
-   "size": 18857,
-   "crc32": 2123615835
+   "size": 14491,
+   "crc32": 20792655
   },
   {
    "name": "小狗偷书签",
    "file": "s22-dog-bookmark-thief.png",
-   "size": 7623,
-   "crc32": 6345363
+   "size": 8370,
+   "crc32": 1820572882
   },
   {
    "name": "再看一页",
    "file": "s23-duo-one-more-page.png",
-   "size": 23937,
-   "crc32": 1163039442
+   "size": 17472,
+   "crc32": 973349338
+  },
+  {
+   "name": "雨天看书",
+   "file": "s24-duo-rainy-reading.png",
+   "size": 16649,
+   "crc32": 1647835554
+  },
+  {
+   "name": "月下偷看",
+   "file": "s25-duo-moon-watch.png",
+   "size": 14929,
+   "crc32": 2601941811
   }
  ]
 }
