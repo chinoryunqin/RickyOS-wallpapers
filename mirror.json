@@ -1,10 +1,10 @@
 {
  "version": 1,
- "baseUrl": "https://cdn.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.5.0/wallpapers/",
+ "baseUrl": "https://cdn.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.6.0/wallpapers/",
  "mirrors": [
-  "https://rickyos-1309217881.cos.ap-guangzhou.myqcloud.com/wallpapers/v1.5.0/",
-  "https://fastly.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.5.0/wallpapers/",
-  "https://github.com/chinoryunqin/RickyOS-wallpapers/releases/download/v1.5.0/"
+  "https://fastly.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.6.0/wallpapers/",
+  "https://github.com/chinoryunqin/RickyOS-wallpapers/releases/download/v1.6.0/",
+  "https://rickyos-1309217881.cos.ap-guangzhou.myqcloud.com/wallpapers/v1.6.0/"
  ],
  "items": [
   {
@@ -230,6 +230,24 @@
    "file": "s20-cat-book-nap.png",
    "size": 28285,
    "crc32": 1462173542
+  },
+  {
+   "name": "猫猫咖啡时间",
+   "file": "s21-cat-coffee-break.png",
+   "size": 18857,
+   "crc32": 2123615835
+  },
+  {
+   "name": "小狗偷书签",
+   "file": "s22-dog-bookmark-thief.png",
+   "size": 7623,
+   "crc32": 6345363
+  },
+  {
+   "name": "再看一页",
+   "file": "s23-duo-one-more-page.png",
+   "size": 23937,
+   "crc32": 1163039442
   }
  ]
 }
