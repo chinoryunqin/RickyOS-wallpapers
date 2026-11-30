@@ -49,6 +49,20 @@ v1.5.0 包含 17 张待机图片（与 v1.4.0 相同），以及 20 张透明壁
 | `wallpapers/s19-cat-window-moon.png` | 窗边看月 |
 | `wallpapers/s20-cat-book-nap.png` | 书堆午睡 |
 
+### 猫狗透明书封
+
+适用于 Plus 和 Pico 的竖屏透明待机。画框、角色和小道具叠在阅读页上，框内透出当前正文。
+
+![三款透明书封叠在阅读页上的效果](previews/transparent-book-covers.jpg)
+
+| 款式 | PNG |
+| --- | --- |
+| 猫猫咖啡时间 | [下载](wallpapers/s21-cat-coffee-break.png?raw=true) |
+| 小狗偷书签 | [下载](wallpapers/s22-dog-bookmark-thief.png?raw=true) |
+| 再看一页 | [下载](wallpapers/s23-duo-one-more-page.png?raw=true) |
+
+把 PNG 放到 SD 卡的 `/images/`，在「壁纸 → 待机 → 透明壁纸」中选图，使用「完整显示」。
+
 透明壁纸是带透明通道的 684×1216 灰阶 PNG。清单里的 `stickers` 列表只有 1.2.0 及以后的固件会读取，旧固件只读 `items`，不受影响。
 
 - `wallpapers/*.png`：684×1216，按 16 级灰阶屏幕适配的 PNG；设为壁纸时设备转换为灰度 BMP。
