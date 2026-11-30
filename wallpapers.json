@@ -1,10 +1,10 @@
 {
  "version": 1,
- "baseUrl": "https://github.com/chinoryunqin/RickyOS-wallpapers/releases/download/v1.6.0/",
+ "baseUrl": "https://github.com/chinoryunqin/RickyOS-wallpapers/releases/download/v1.7.0/",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.6.0/wallpapers/",
-  "https://fastly.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.6.0/wallpapers/",
-  "https://rickyos-1309217881.cos.ap-guangzhou.myqcloud.com/wallpapers/v1.6.0/"
+  "https://cdn.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.7.0/wallpapers/",
+  "https://fastly.jsdelivr.net/gh/chinoryunqin/RickyOS-wallpapers@v1.7.0/wallpapers/",
+  "https://rickyos-1309217881.cos.ap-guangzhou.myqcloud.com/wallpapers/v1.7.0/"
  ],
  "items": [
   {
@@ -260,6 +260,18 @@
    "file": "s25-duo-moon-watch.png",
    "size": 14929,
    "crc32": 2601941811
+  },
+  {
+   "name": "书签拔河",
+   "file": "s26-duo-bookmark-tug.png",
+   "size": 24435,
+   "crc32": 3954202441
+  },
+  {
+   "name": "读到这儿，击个掌",
+   "file": "s27-duo-reading-high-five.png",
+   "size": 29872,
+   "crc32": 91665469
   }
  ]
 }

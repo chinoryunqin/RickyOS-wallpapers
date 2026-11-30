@@ -2,7 +2,7 @@
 
 RickyOS 在 Read Pico 与 Metalio E-Ink4 Plus 的「应用 → 待机显示」和「设置 → 电源与待机」里提供「下载默认图片」，从这里下载到 `/images/待机图片/`。
 
-v1.6.0 包含 17 张待机图片和 25 张透明壁纸，本次新增 5 张猫狗透明书封。
+v1.7.0 包含 17 张待机图片和 27 张透明壁纸，本次新增 2 张猫狗对话框书封。
 
 | 文件 | 设备上的名字 |
 | --- | --- |
@@ -62,6 +62,13 @@ v1.6.0 包含 17 张待机图片和 25 张透明壁纸，本次新增 5 张猫�
 | 再看一页 | [下载](wallpapers/s23-duo-one-more-page.png?raw=true) |
 | 雨天看书 | [下载](wallpapers/s24-duo-rainy-reading.png?raw=true) |
 | 月下偷看 | [下载](wallpapers/s25-duo-moon-watch.png?raw=true) |
+
+![两款猫狗对话框透明书封叠在阅读页上的效果](previews/dialogue-book-covers-interaction.jpg)
+
+| 款式 | PNG |
+| --- | --- |
+| 书签拔河 | [下载](wallpapers/s26-duo-bookmark-tug.png?raw=true) |
+| 读到这儿，击个掌 | [下载](wallpapers/s27-duo-reading-high-five.png?raw=true) |
 
 把 PNG 放到 SD 卡的 `/images/`，在「壁纸 → 待机 → 透明壁纸」中选图，使用「完整显示」。
 
